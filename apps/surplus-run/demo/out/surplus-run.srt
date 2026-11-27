@@ -1,0 +1,47 @@
+1
+00:00:03,200 --> 00:00:06,767
+After a winter fair or catering order, good food often
+
+2
+00:00:06,767 --> 00:00:11,060
+spoils while organisers phone charities that have already closed.
+
+3
+00:00:12,010 --> 00:00:17,362
+Surplus Run turns the town into a lantern route: donor windows glow with halos
+
+4
+00:00:17,362 --> 00:00:23,880
+sized to their safe-until time, and charity lamp posts brighten with remaining fridge capacity.
+
+5
+00:00:24,686 --> 00:00:28,781
+Switching to the Chilled lens separates cold-box items
+
+6
+00:00:28,781 --> 00:00:32,496
+subject to the two-hour rule from ambient crates.
+
+7
+00:00:33,309 --> 00:00:37,548
+The Today panel ranks urgent posts expiring in under ninety
+
+8
+00:00:37,548 --> 00:00:42,289
+minutes alongside charities closing soon with a delivery en route.
+
+9
+00:00:43,093 --> 00:00:46,093
+Flipping to the Driver view enlarges the next stop
+
+10
+00:00:46,093 --> 00:00:49,033
+on the active van route and dims unrelated sites.
+
+11
+00:00:49,847 --> 00:00:55,178
+Every delivered lot generates a donor receipt recording kilograms, meals at
+
+12
+00:00:55,178 --> 00:00:59,087
+0.54 kg per meal, and exact minutes out of temperature.
